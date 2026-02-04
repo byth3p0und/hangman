@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="hangman.tests/hangman.tests.csproj" />
+  <Project Path="hangman/hangman.csproj" />
+</Solution>
