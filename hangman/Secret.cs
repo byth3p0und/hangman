@@ -6,6 +6,7 @@ namespace hangman
 {
     internal class Secret
     {
+        // todo: Make configurable
         private const char HIDDEN_SYMBOL = '_';
 
         private readonly string _value;
